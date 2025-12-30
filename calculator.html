@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calcualator</title>
+      
+    </head>
+    <body>
+        <h1>Grade Calculator</h1>
+        <input type="number" id="marks" placeholder="enter your marks">
+        <button onclick="checkgrade()">Check Grade</button>
+        <button onclick="changeColor('red')">Red</button>
+        <button onclick="changeColor('green')">green</button>
+        <button onclick="changeColor('blue')">blue</button>
+        <p id="result"></p>
+        <script>
+            function checkgrade()
+            {
+                let marks=document.getElementById("marks").value;
+                let grade="";
+                 if (marks>=80)
+                 {
+                    grade="A+";
+                 }
+                 else if (marks>=60)
+                 {
+                    grade = "A";
+                 }
+                  else if (marks >= 60) 
+                 {
+                     grade = "b";
+                 }
+                 else if (marks >= 40) 
+                 {
+                      grade = "Pass";
+
+                 }
+                 else
+                 {
+                    grade="Fail";
+                 }
+                 document.getElementById("result").innerHTML= "grade:" + grade;
+            
+            }
+            function changeColor(color)
+            {
+                document.body.style.backgroundColor=color;
+            }
+
+            
+        </script>
+
+    </body>
+</html>
